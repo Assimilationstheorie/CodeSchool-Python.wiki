@@ -2,7 +2,7 @@
 ***
 ### System:
 ♠️ macOS 10.14.4
-♠️ Python 2.7.10
+♠️ Python 3.7.3
 ### Benutzung:
 * Mit dem Terminal in das "python-playground" gehen:
 `cd python-playground`
