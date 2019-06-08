@@ -9,4 +9,4 @@
 `cd python-playground/playground`
 * Das gewünschte Python-Script ausführen z.B.:
 
-`python numbers.py`
+`python3 numbers.py`
